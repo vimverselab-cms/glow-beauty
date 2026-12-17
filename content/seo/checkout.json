@@ -1,0 +1,26 @@
+{
+  "title": "Checkout — Auréa Skin Atelier",
+  "description": "Complete your Auréa order: delivery details, Inside or Outside Dhaka, cash on delivery, and a WhatsApp confirmation with your full order.",
+  "canonical": null,
+  "robots": {
+    "index": false,
+    "follow": true
+  },
+  "image": "https://images.pexels.com/photos/15930068/pexels-photo-15930068/free-photo-of-vial-of-cosmetic-on-pink-background.jpeg?auto=compress&cs=tinysrgb&w=1200",
+  "imageAlt": null,
+  "og": {
+    "title": "Checkout — Auréa",
+    "description": "Cash on delivery, nationwide. Confirm your order on WhatsApp.",
+    "type": "website"
+  },
+  "twitter": {
+    "card": "summary_large_image",
+    "title": null,
+    "description": null
+  },
+  "schema": null,
+  "head": [
+    "<link rel=\"icon\" href=\"/assets/img/favicon.svg\">",
+    "<meta name=\"theme-color\" content=\"#FFF8F5\">"
+  ]
+}

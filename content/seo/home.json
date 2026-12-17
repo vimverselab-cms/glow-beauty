@@ -1,0 +1,63 @@
+{
+  "title": "Auréa — Soft Glow Skincare, Serums & Makeup in Dhaka",
+  "description": "Small-batch serums, moisturisers, SPF and soft colour for humid Bangladeshi skin. Shop by concern, take the 60-second skin quiz, and order on WhatsApp with cash on delivery.",
+  "canonical": null,
+  "robots": {
+    "index": true,
+    "follow": true
+  },
+  "image": "https://images.pexels.com/photos/15930068/pexels-photo-15930068/free-photo-of-vial-of-cosmetic-on-pink-background.jpeg?auto=compress&cs=tinysrgb&w=1200",
+  "imageAlt": null,
+  "og": {
+    "title": "Auréa — Skin that glows from within",
+    "description": "Dermatologist-friendly skincare and soft colour, formulated for Bangladesh. Free skin advice on WhatsApp, cash on delivery nationwide.",
+    "type": "website"
+  },
+  "twitter": {
+    "card": "summary_large_image",
+    "title": "Auréa — Skin that glows from within",
+    "description": "Small-batch skincare and colour, made for humid Bangladeshi skin."
+  },
+  "schema": {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+      {
+        "@type": "Question",
+        "name": "How do I place an order?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Add what you love to your bag, open checkout, fill in your address, then press Confirm Order on WhatsApp. Nothing is sent until you press send inside WhatsApp. Our team confirms stock, delivery time and the total in the chat."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "How much is delivery?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Delivery is ৳70 inside Dhaka and ৳150 outside Dhaka. Inside Dhaka usually arrives in 1–2 working days, outside Dhaka in 2–4 working days. Cash on delivery is available nationwide."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Are the products authentic?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Every product is sourced from the formulator or an authorised distributor, stored away from direct sunlight, and checked before dispatch. We never sell decanted, expired or repackaged stock."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Can I return a product?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Unopened products in their original packaging can be returned within 7 days of delivery. For hygiene reasons opened skincare and makeup cannot be returned, but message us — we will always try to find a fair solution."
+        }
+      }
+    ]
+  },
+  "head": [
+    "<link rel=\"icon\" href=\"/assets/img/favicon.svg\">",
+    "<meta name=\"theme-color\" content=\"#FFF8F5\">"
+  ]
+}

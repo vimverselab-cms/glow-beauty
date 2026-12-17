@@ -1,0 +1,26 @@
+{
+  "title": "Privacy, Terms, Refunds & Delivery — Auréa",
+  "description": "Auréa's privacy promise, terms of service, refund and return policy, and delivery charges for Inside and Outside Dhaka.",
+  "canonical": null,
+  "robots": {
+    "index": true,
+    "follow": true
+  },
+  "image": "https://images.pexels.com/photos/5928036/pexels-photo-5928036.jpeg?auto=compress&cs=tinysrgb&w=1200",
+  "imageAlt": null,
+  "og": {
+    "title": "Privacy, Terms, Refunds & Delivery — Auréa",
+    "description": "Plain-language policies for ordering authentic skincare and colour from Auréa, with cash on delivery nationwide.",
+    "type": "website"
+  },
+  "twitter": {
+    "card": "summary_large_image",
+    "title": null,
+    "description": null
+  },
+  "schema": null,
+  "head": [
+    "<link rel=\"icon\" href=\"/assets/img/favicon.svg\">",
+    "<meta name=\"theme-color\" content=\"#FFF8F5\">"
+  ]
+}

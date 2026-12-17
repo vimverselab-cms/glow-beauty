@@ -1,0 +1,329 @@
+{
+  "link1": {
+    "text": "Skip to content",
+    "href": "#main",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "text1": "Cash on delivery nationwide · 100% authentic · Free skin advice on WhatsApp",
+  "text2": "Auréa",
+  "text3": "Skin Atelier",
+  "link2": {
+    "text": "Shop",
+    "href": "/#shop",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link3": {
+    "text": "Skincare",
+    "href": "/?group=skincare#shop",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link4": {
+    "text": "Makeup",
+    "href": "/?group=makeup#shop",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link5": {
+    "text": "Hair & Body",
+    "href": "/?group=hairbody#shop",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link6": {
+    "text": "Quiz",
+    "href": "/#quiz",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link7": {
+    "text": "Routine",
+    "href": "/#routine",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "text4": "0",
+  "text5": "0",
+  "text6": "Checkout",
+  "text7": "Almost",
+  "text8": "glowing.",
+  "text9": "No account, no card. Fill in where the parcel should go, choose your delivery zone, then send the order to us on WhatsApp. We confirm everything before dispatch.",
+  "text10": "Bag",
+  "text11": "2",
+  "text12": "Delivery details",
+  "text13": "3",
+  "text14": "WhatsApp confirm",
+  "text15": "Your glow kit is empty",
+  "text16": "Add a cleanser, a serum and an SPF — or take the quiz and let us build the routine for you.",
+  "link8": {
+    "text": "Explore the shop",
+    "href": "/#shop",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link9": {
+    "text": "Take the skin quiz",
+    "href": "/#quiz",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "text17": "Delivery details",
+  "text18": "Saved only on this device",
+  "text19": "Saved details loaded. Check that they are still correct.",
+  "text20": "Clear saved details",
+  "text21": "Full name",
+  "text22": "Mobile number",
+  "text23": "11 digits, starting with 013–019.",
+  "text24": "Full address",
+  "text25": "Area / thana",
+  "text26": "District",
+  "text27": "Select district",
+  "text28": "Dhaka",
+  "text29": "Gazipur",
+  "text30": "Narayanganj",
+  "text31": "Chattogram",
+  "text32": "Cumilla",
+  "text33": "Cox's Bazar",
+  "text34": "Sylhet",
+  "text35": "Rajshahi",
+  "text36": "Khulna",
+  "text37": "Barishal",
+  "text38": "Rangpur",
+  "text39": "Mymensingh",
+  "text40": "Bogura",
+  "text41": "Jashore",
+  "text42": "Brahmanbaria",
+  "text43": "Narsingdi",
+  "text44": "Tangail",
+  "text45": "Faridpur",
+  "text46": "Noakhali",
+  "text47": "Dinajpur",
+  "text48": "Skin note",
+  "text49": "(optional)",
+  "text50": "We read every note before packing.",
+  "text51": "Delivery zone",
+  "text52": "Nationwide courier",
+  "text53": "Inside Dhaka",
+  "text54": "1–2 working days",
+  "text55": "৳70",
+  "text56": "Outside Dhaka",
+  "text57": "2–4 working days",
+  "text58": "৳150",
+  "text59": "Courier delays during Eid and heavy rain are possible. We will share the tracking number on WhatsApp as soon as it is booked.",
+  "text60": "Payment",
+  "text61": "No advance payment",
+  "text62": "Cash on Delivery",
+  "text63": "Pay the courier when your parcel arrives. Check the seal before you pay.",
+  "text64": "Only option",
+  "text65": "Save these details on this device for next time. You can clear them whenever you like.",
+  "text66": "Your order",
+  "text67": "Edit bag",
+  "text68": "Subtotal",
+  "text69": "৳0",
+  "text70": "Delivery",
+  "text71": "৳70",
+  "text72": "Total",
+  "text73": "৳70",
+  "text74": "Confirm order on WhatsApp",
+  "text75": "Nothing is sent until you press send in WhatsApp",
+  "text76": "What happens next?",
+  "text77": "Your order opens in WhatsApp with every item, shade and total. We confirm stock, delivery time and the final amount in the chat. Payment is cash on delivery.",
+  "text78": "Your order is ready",
+  "text79": "in",
+  "text80": "WhatsApp.",
+  "text81": "Press send in the chat to confirm. We will reply with stock, delivery time and the final total — usually within 15 minutes during shop hours.",
+  "link10": {
+    "text": "Open WhatsApp again",
+    "href": "#",
+    "target": "_blank",
+    "rel": "noopener",
+    "title": null
+  },
+  "link11": {
+    "text": "Continue shopping",
+    "href": "/#shop",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "text82": "1",
+  "text83": "Choose your products",
+  "text84": "2",
+  "text85": "Send the order on WhatsApp",
+  "text86": "3",
+  "text87": "Pay cash on delivery",
+  "link12": {
+    "text": "Get offers on WhatsApp",
+    "href": "https://wa.me/",
+    "target": "_blank",
+    "rel": "noopener",
+    "title": null
+  },
+  "image1": {
+    "src": "/assets/img/logo.svg",
+    "alt": "Auréa Skin Atelier",
+    "title": null,
+    "width": 196,
+    "height": 55,
+    "loading": "lazy"
+  },
+  "text88": "Small-batch skincare and colour, formulated for humid Bangladeshi skin.",
+  "text89": "Shop",
+  "link13": {
+    "text": "Skincare",
+    "href": "/?group=skincare#shop",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link14": {
+    "text": "Makeup",
+    "href": "/?group=makeup#shop",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link15": {
+    "text": "Hair & body",
+    "href": "/?group=hairbody#shop",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link16": {
+    "text": "Acne & breakouts",
+    "href": "/?concern=Acne#shop",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link17": {
+    "text": "Dark spots",
+    "href": "/?concern=Dark%20spots#shop",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link18": {
+    "text": "Sun care",
+    "href": "/?concern=Sun%20care#shop",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link19": {
+    "text": "Skin quiz",
+    "href": "/#quiz",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "text90": "Help",
+  "link20": {
+    "text": "How to order",
+    "href": "/#faq",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link21": {
+    "text": "Delivery & charges",
+    "href": "/policy#delivery",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "text91": "Inside Dhaka",
+  "text92": "৳70",
+  "text93": "Outside Dhaka",
+  "text94": "৳150",
+  "link22": {
+    "text": "Authenticity promise",
+    "href": "/policy#terms",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link23": {
+    "text": "Return policy",
+    "href": "/policy#refund",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link24": {
+    "text": "Privacy",
+    "href": "/policy#privacy",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "text95": "Contact",
+  "text96": "WhatsApp",
+  "text97": "+880 1817 807594",
+  "text98": "Call",
+  "text99": "+880 1817 807594",
+  "link25": {
+    "text": "hello@aurea.com.bd",
+    "href": "mailto:hello@aurea.com.bd",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "text100": "House 12, Road 7, Gulshan 1, Dhaka 1212",
+  "text101": "Saturday–Thursday, 10am – 8pm",
+  "text102": "Order updates, restocks and small-batch drops. No spam, ever.",
+  "link26": {
+    "text": "Join the list",
+    "href": "https://wa.me/",
+    "target": "_blank",
+    "rel": "noopener",
+    "title": null
+  },
+  "text103": "2026",
+  "text104": "Auréa",
+  "text105": ". All rights reserved.",
+  "link27": {
+    "text": "Privacy",
+    "href": "/policy#privacy",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link28": {
+    "text": "Terms",
+    "href": "/policy#terms",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link29": {
+    "text": "Refunds",
+    "href": "/policy#refund",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link30": {
+    "text": "Delivery",
+    "href": "/policy#delivery",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "text106": "Cash on delivery",
+  "text107": "100% authentic",
+  "text108": "7-day unopened returns",
+  "text109": "Nationwide"
+}

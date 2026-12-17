@@ -1,0 +1,285 @@
+{
+  "link1": {
+    "text": "Skip to content",
+    "href": "#main",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "text1": "Cash on delivery nationwide · 100% authentic · Free skin advice on WhatsApp",
+  "text2": "Auréa",
+  "text3": "Skin Atelier",
+  "link2": {
+    "text": "Shop",
+    "href": "/#shop",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link3": {
+    "text": "Skincare",
+    "href": "/?group=skincare#shop",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link4": {
+    "text": "Makeup",
+    "href": "/?group=makeup#shop",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link5": {
+    "text": "Hair & Body",
+    "href": "/?group=hairbody#shop",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link6": {
+    "text": "Quiz",
+    "href": "/#quiz",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link7": {
+    "text": "Routine",
+    "href": "/#routine",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "text4": "0",
+  "text5": "0",
+  "link8": {
+    "text": "Home",
+    "href": "/",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link9": {
+    "text": "Shop",
+    "href": "/#shop",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "text6": "Product",
+  "image1": {
+    "src": "/assets/img/fallback-product.svg",
+    "alt": "Product image",
+    "title": null,
+    "width": 760,
+    "height": 855,
+    "loading": "eager"
+  },
+  "text7": "Tap to zoom",
+  "text8": "100% authentic",
+  "text9": "Nationwide delivery",
+  "text10": "Cash on delivery",
+  "text11": "That product has wandered off.",
+  "text12": "The link may be old, or the product may have sold out and retired. The rest of the edit is still here — and we are happy to help you find a stand-in.",
+  "link10": {
+    "text": "Back to the shop",
+    "href": "/#shop",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link11": {
+    "text": "Ask on WhatsApp",
+    "href": "https://wa.me/",
+    "target": "_blank",
+    "rel": "noopener",
+    "title": null
+  },
+  "text13": "Complete the routine",
+  "text14": "What goes",
+  "text15": "with it",
+  "text16": "Three steps that play nicely with this one — no clashing actives.",
+  "text17": "Keep looking",
+  "text18": "You may also",
+  "text19": "love",
+  "link12": {
+    "text": "Shop all",
+    "href": "/#shop",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "text20": "৳0",
+  "text21": "Product",
+  "text22": "Add to bag",
+  "text23": "1",
+  "text24": "Choose your products",
+  "text25": "2",
+  "text26": "Send the order on WhatsApp",
+  "text27": "3",
+  "text28": "Pay cash on delivery",
+  "link13": {
+    "text": "Get offers on WhatsApp",
+    "href": "https://wa.me/",
+    "target": "_blank",
+    "rel": "noopener",
+    "title": null
+  },
+  "image2": {
+    "src": "/assets/img/logo.svg",
+    "alt": "Auréa Skin Atelier",
+    "title": null,
+    "width": 196,
+    "height": 55,
+    "loading": "lazy"
+  },
+  "text29": "Small-batch skincare and colour, formulated for humid Bangladeshi skin.",
+  "text30": "Shop",
+  "link14": {
+    "text": "Skincare",
+    "href": "/?group=skincare#shop",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link15": {
+    "text": "Makeup",
+    "href": "/?group=makeup#shop",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link16": {
+    "text": "Hair & body",
+    "href": "/?group=hairbody#shop",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link17": {
+    "text": "Acne & breakouts",
+    "href": "/?concern=Acne#shop",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link18": {
+    "text": "Dark spots",
+    "href": "/?concern=Dark%20spots#shop",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link19": {
+    "text": "Sun care",
+    "href": "/?concern=Sun%20care#shop",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link20": {
+    "text": "Skin quiz",
+    "href": "/#quiz",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "text31": "Help",
+  "link21": {
+    "text": "How to order",
+    "href": "/#faq",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link22": {
+    "text": "Delivery & charges",
+    "href": "/policy#delivery",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "text32": "Inside Dhaka",
+  "text33": "৳70",
+  "text34": "Outside Dhaka",
+  "text35": "৳150",
+  "link23": {
+    "text": "Authenticity promise",
+    "href": "/policy#terms",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link24": {
+    "text": "Return policy",
+    "href": "/policy#refund",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link25": {
+    "text": "Privacy",
+    "href": "/policy#privacy",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "text36": "Contact",
+  "text37": "WhatsApp",
+  "text38": "+880 1817 807594",
+  "text39": "Call",
+  "text40": "+880 1817 807594",
+  "link26": {
+    "text": "hello@aurea.com.bd",
+    "href": "mailto:hello@aurea.com.bd",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "text41": "House 12, Road 7, Gulshan 1, Dhaka 1212",
+  "text42": "Saturday–Thursday, 10am – 8pm",
+  "text43": "Order updates, restocks and small-batch drops. No spam, ever.",
+  "link27": {
+    "text": "Join the list",
+    "href": "https://wa.me/",
+    "target": "_blank",
+    "rel": "noopener",
+    "title": null
+  },
+  "text44": "2026",
+  "text45": "Auréa",
+  "text46": ". All rights reserved.",
+  "link28": {
+    "text": "Privacy",
+    "href": "/policy#privacy",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link29": {
+    "text": "Terms",
+    "href": "/policy#terms",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link30": {
+    "text": "Refunds",
+    "href": "/policy#refund",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link31": {
+    "text": "Delivery",
+    "href": "/policy#delivery",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "text47": "Cash on delivery",
+  "text48": "100% authentic",
+  "text49": "7-day unopened returns",
+  "text50": "Nationwide"
+}

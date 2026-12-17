@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 500" role="img" aria-label="Product image placeholder">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#FFF8F5"/>
+      <stop offset="1" stop-color="#F6D5CF"/>
+    </linearGradient>
+  </defs>
+  <rect width="400" height="500" fill="url(#bg)"/>
+  <circle cx="200" cy="268" r="118" fill="#E8A3A0" opacity=".22"/>
+  <ellipse cx="200" cy="415" rx="118" ry="20" fill="#3B1F2B" opacity=".07"/>
+  <rect x="148" y="190" width="104" height="180" rx="26" fill="#FFF8F5" stroke="#C8A26B" stroke-width="2"/>
+  <rect x="174" y="152" width="52" height="44" rx="10" fill="#3B1F2B" opacity=".82"/>
+  <rect x="168" y="250" width="64" height="3" rx="1.5" fill="#C8A26B" opacity=".7"/>
+  <text x="200" y="292" text-anchor="middle" font-family="Georgia, serif" font-size="20" fill="#3B1F2B" opacity=".72">AURÉA</text>
+  <path d="M200 70l4 12 12 4-12 4-4 12-4-12-12-4 12-4z" fill="#C8A26B" opacity=".65"/>
+</svg>

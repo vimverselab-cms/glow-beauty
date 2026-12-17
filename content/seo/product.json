@@ -1,0 +1,26 @@
+{
+  "title": "Auréa — Product details",
+  "description": "Full details, ingredients and delivery information for an Auréa skincare or makeup product. Order on WhatsApp with cash on delivery.",
+  "canonical": null,
+  "robots": {
+    "index": true,
+    "follow": true
+  },
+  "image": "https://images.pexels.com/photos/15930068/pexels-photo-15930068/free-photo-of-vial-of-cosmetic-on-pink-background.jpeg?auto=compress&cs=tinysrgb&w=1200",
+  "imageAlt": null,
+  "og": {
+    "title": "Auréa — Product details",
+    "description": "Small-batch skincare and colour, formulated for humid Bangladeshi skin.",
+    "type": "website"
+  },
+  "twitter": {
+    "card": "summary_large_image",
+    "title": null,
+    "description": null
+  },
+  "schema": null,
+  "head": [
+    "<link rel=\"icon\" href=\"/assets/img/favicon.svg\">",
+    "<meta name=\"theme-color\" content=\"#FFF8F5\">"
+  ]
+}

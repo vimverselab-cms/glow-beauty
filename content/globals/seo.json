@@ -1,0 +1,10 @@
+{
+  "siteName": "Auréa",
+  "titleTemplate": "%s · Auréa",
+  "defaultImage": "/og-default.png",
+  "defaultImageAlt": "Auréa",
+  "locale": "en_US",
+  "twitterSite": null,
+  "head": [],
+  "schema": null
+}
